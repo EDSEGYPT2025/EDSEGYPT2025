@@ -27,7 +27,7 @@ cafe operations and Android apps.
 | --- | --- |
 | **Founder** | SAWA GATE — software house in 6th of October City, Egypt |
 | **Head of the Information & Digital Transformation Center** | Ittihad Bishababha |
-| **Computer teacher** | First-year secondary school |
+| **Computer teacher** |  secondary school |
 
 ### Products
 
